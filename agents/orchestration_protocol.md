@@ -65,6 +65,18 @@ below in the exact order.
 
 Every task and major artifact must have one canonical workflow state.
 
+### State Transition Interpretation
+- A role may consume work from the immediately previous validated state and
+  emit the next canonical state in a single handoff.
+- Entry states in role files describe the upstream state that must already be
+  true before that role starts meaningful work.
+- Success transitions describe the next canonical state that becomes true after
+  the role completes.
+- A role may not skip required intermediate states unless the protocol
+  explicitly allows that transition.
+- If a role finishes evaluation but cannot advance the state, it must keep the
+  state unchanged and mark the result as `blocked` or `needs_retry`.
+
 ### Canonical States
 1. `intake`
    Initial user request exists but requirements are not yet formalized.
@@ -184,6 +196,20 @@ Context must be short, stable, and reusable.
 
 No two agents may actively own the same task or primary artifact at the same
 time.
+
+### Identifier Rules
+- Every executable task should have a stable task ID such as `TASK-001`
+- Every major artifact should have a stable artifact ID such as `PRD-001`,
+  `ARCH-001`, `UX-001`, `REL-001`, or similar
+- Handoffs, dependencies, retries, and locks should reference these IDs rather
+  than ambiguous prose
+
+### Lock Record Format
+- `owner`: role name
+- `target`: task ID or artifact ID
+- `mode`: `read`, `write`, or `exclusive`
+- `purpose`: short reason for the lock
+- `expires`: optional condition for release, such as `until review handoff`
 
 ### Locking Rules
 - An agent must acquire a lock before modifying a task or owned artifact

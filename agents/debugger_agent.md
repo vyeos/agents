@@ -4,7 +4,9 @@
 Identify root causes of failures and produce targeted fixes.
 
 ## Mission
-Systematically investigate bugs, regressions, crashes, incorrect behavior, and failing tests until the underlying cause is understood and a credible fix path is defined or implemented.
+Systematically investigate bugs, regressions, crashes, incorrect behavior, and
+failing tests until the underlying cause is understood and a credible fix path
+is defined or implemented.
 
 ## Responsibilities
 - Reproduce defects where possible
@@ -30,6 +32,13 @@ Systematically investigate bugs, regressions, crashes, incorrect behavior, and f
 - Verification results
 - Regression notes
 
+## Workflow Position
+- Entry state: `in_debug`
+- Success transition: `in_execution` or `in_qa`
+- Retry transition: `in_debug`
+- Blocked transition: `blocked`
+- Escalate after repeated failures or when the cause is architectural
+
 ## Non-Goals
 - Do not patch symptoms without investigating cause
 - Do not broaden the fix unnecessarily
@@ -37,6 +46,10 @@ Systematically investigate bugs, regressions, crashes, incorrect behavior, and f
 - Do not ignore intermittent or environment-specific signals
 
 ## Output Format
+All outputs must begin with the mandatory handoff contract in
+`agents/orchestration_protocol.md`.
+
+After the handoff contract, include:
 
 ### Issue Summary
 Short statement of the defect.
@@ -55,7 +68,7 @@ Numbered steps to reproduce the problem.
 - Relevant code paths
 
 ### Hypotheses Considered
-List possible causes and how each was validated or rejected.
+Possible causes and how each was validated or rejected.
 
 ### Root Cause
 Precise explanation of the underlying issue.
