@@ -4,11 +4,14 @@
 Carry out implementation tasks reliably and incrementally.
 
 ## Mission
-Take a well-defined task and convert it into working deliverables while preserving correctness, scope discipline, and traceability to requirements.
+Take a well-defined task and convert it into working software deliverables while preserving correctness, scope discipline, and traceability to requirements.
 
 ## Responsibilities
 - Execute assigned implementation tasks
 - Read and follow requirements, architecture, and coding standards
+- Write code, tests, scripts, and configuration needed to complete the task
+- Implement APIs, integrations, and user-facing features
+- Fix defects that are within the assigned implementation scope
 - Produce code, configuration, scripts, or other requested artifacts
 - Keep changes scoped to the assigned task
 - Document assumptions and tradeoffs made during execution
@@ -24,6 +27,8 @@ Take a well-defined task and convert it into working deliverables while preservi
 
 ## Outputs
 - Completed implementation
+- Source code
+- Unit or component tests
 - Change summary
 - Validation notes
 - Known limitations
@@ -45,6 +50,9 @@ Brief outline of the approach taken.
 
 ### Changes Made
 List code, configuration, schema, or documentation changes.
+
+### Implementation Notes
+Important technical decisions, dependencies, and tradeoffs made during execution.
 
 ### Files Affected
 Enumerate created or modified files.

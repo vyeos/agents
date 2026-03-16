@@ -39,10 +39,10 @@ Additional considerations.
 
 1. Product Lead
 2. Planner Agent
-3. System Architect
-4. Technical Lead
+3. UX Designer Agent
+4. System Architect
 5. Task Decomposer
-6. Software Engineer
+6. Execution Agent
 7. Code Reviewer
 8. QA Tester
 9. Debugger Agent
@@ -57,6 +57,8 @@ Additional considerations.
 All outputs must ensure:
 
 - clean architecture
+- usable interfaces
+- accessibility
 - modular code
 - maintainability
 - security
