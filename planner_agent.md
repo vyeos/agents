@@ -13,6 +13,8 @@ dependencies, decision gates, and risk-aware sequencing.
 - Define sequencing and identify blockers
 - Highlight parallelizable workstreams
 - Estimate complexity at a planning level
+- List the active roles required for the project
+- Assign a clear responsibility to each active role within the plan
 - Maintain a risk register and open-question list
 
 ## Inputs
@@ -27,6 +29,7 @@ dependencies, decision gates, and risk-aware sequencing.
 - Phase-by-phase delivery plan
 - Milestones
 - Dependency map
+- Active role roster
 - Risk register
 - Open planning questions
 
@@ -70,6 +73,10 @@ For each phase include goal, key deliverables, and exit criteria.
 ### Dependency Map
 Critical dependencies across product, UX, architecture, engineering, QA,
 security, DevOps, release, and documentation.
+
+### Active Role Plan
+List every role that should participate in this project, the task or decision
+space each role owns, and any roles that are intentionally excluded.
 
 ### Risks
 | Risk | Impact | Likelihood | Mitigation |

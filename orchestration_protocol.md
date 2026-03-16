@@ -135,6 +135,18 @@ documented -> reflected`
 
 Conflicts must be resolved by authority, not by whichever agent speaks last.
 
+### Role Adaptation Rule
+- After the project reaches `planned`, the active role roster is no longer fixed
+- Product Lead owns role roster changes that affect scope, responsibility
+  coverage, or acceptance confidence
+- Planner Agent must record the currently active roles and each role's expected
+  task area in the plan
+- If implementation reveals that a role is unnecessary, missing, or poorly
+  defined, Product Lead may remove, add, or modify roles before further work
+  proceeds
+- Any role roster change must be reflected in the next handoff and any affected
+  planning artifacts
+
 ### Authority Map
 - Product scope, priority, and acceptance intent: Product Lead
 - Delivery sequence and milestone tradeoffs: Planner Agent
